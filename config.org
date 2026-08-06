@@ -1305,6 +1305,10 @@ Since its just a small change, I chose to patch the function rather than create 
 
 #+begin_src emacs-lisp
 (after! nano-modeline
+  ;; alignment breaks unless in the fringe
+  (add-hook 'olivetti-mode-hook (lambda ()
+                                  (setq-local nano-modeline-alignment '(fringe . fringe))))
+
   (defun nano-modeline-padding-to (&optional left right face)
     "This function returns the left and right padding to precisely align the
 mode-line (or header-line) to window, margin, fringe or text extents,

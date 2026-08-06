@@ -12,6 +12,12 @@
 ;;
 
 (setq doom-theme 'doom-earl-grey)
+(after! org-modern
+  (custom-set-faces
+   '(org-modern-tag     ((t (:background "#ECD9E2" :extend t))))))
+;; (after! nano-modeline
+;;   (custom-set-faces
+;;    '(nano-modeline-face-buffer-modified     ((t (:background "#ECD9E2" :extend t))))))
 
 ;;
 ;; ROSE PINE
