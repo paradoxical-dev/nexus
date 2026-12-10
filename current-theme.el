@@ -4,17 +4,17 @@
 ;; NORD
 ;;
 
-;; (setq doom-theme 'doom-nord)
+(setq doom-theme 'doom-nord)
 ;; (setq doom-theme 'doom-nord-light)
 
 ;;
 ;; EARL GREY
 ;;
 
-(setq doom-theme 'doom-earl-grey)
-(after! org-modern
-  (custom-set-faces
-   '(org-modern-tag     ((t (:background "#ECD9E2" :extend t))))))
+;; (setq doom-theme 'doom-earl-grey)
+;; (after! org-modern
+;;   (custom-set-faces
+;;    '(org-modern-tag     ((t (:background "#ECD9E2" :extend t))))))
 ;; (after! nano-modeline
 ;;   (custom-set-faces
 ;;    '(nano-modeline-face-buffer-modified     ((t (:background "#ECD9E2" :extend t))))))
